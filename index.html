@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusFlow — Open Source Productivity Mini App</title>
+  <meta name="description" content="FocusFlow is a free, open source mini app that combines a to-do list with a Pomodoro focus timer. No build step, no backend, runs anywhere." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>🎯 FocusFlow</h1>
+      <p class="tagline">A tiny open source productivity app: plan your tasks, focus with Pomodoro, get things done.</p>
+      <p class="badges">
+        <span class="badge">Open Source</span>
+        <span class="badge">No Build Step</span>
+        <span class="badge">Vanilla JS</span>
+        <span class="badge">MLH Global Hack Week</span>
+      </p>
+    </div>
+  </header>
+
+  <main class="container grid">
+    <section class="card" aria-labelledby="tasks-heading">
+      <h2 id="tasks-heading">📝 My Tasks</h2>
+      <form id="task-form">
+        <label class="sr-only" for="task-input">New task</label>
+        <input id="task-input" type="text" placeholder="Add a new task, e.g. Read an open source README" maxlength="120" required />
+        <button type="submit">Add</button>
+      </form>
+      <ul id="task-list" class="task-list"></ul>
+      <p id="task-empty" class="muted">No tasks yet. Add your first task above.</p>
+      <p class="stats"><strong id="stats-text">0 of 0 tasks completed</strong></p>
+      <button id="clear-done" type="button" class="secondary">Clear completed</button>
+    </section>
+
+    <section class="card" aria-labelledby="timer-heading">
+      <h2 id="timer-heading">⏱️ Pomodoro Timer</h2>
+      <div class="timer-modes" role="group" aria-label="Timer mode">
+        <button type="button" data-mode="focus" class="mode-btn active">Focus 25m</button>
+        <button type="button" data-mode="short">Break 5m</button>
+        <button type="button" data-mode="long">Break 15m</button>
+      </div>
+      <div id="timer-display" class="timer-display" aria-live="polite">25:00</div>
+      <p id="timer-status" class="muted">Ready to focus.</p>
+      <div class="timer-actions">
+        <button id="timer-start" type="button">Start</button>
+        <button id="timer-pause" type="button" class="secondary">Pause</button>
+        <button id="timer-reset" type="button" class="secondary">Reset</button>
+      </div>
+      <p class="stats">Completed focus sessions: <strong id="session-count">0</strong></p>
+    </section>
+
+    <section class="card full-width" aria-labelledby="about-heading">
+      <h2 id="about-heading">🌍 Why FocusFlow?</h2>
+      <p>
+        FocusFlow was built for <strong>MLH Global Hack Week: Open Source Week</strong> to show that a useful,
+        real app does not need a framework or a backend. It is one HTML file, one CSS file and one JavaScript
+        file — easy to read, easy to fork, and easy to contribute to. That makes it a perfect first open source project.
+      </p>
+      <ul>
+        <li>✅ Tasks are saved automatically in your browser (localStorage)</li>
+        <li>✅ Pomodoro timer with focus and break modes</li>
+        <li>✅ Works offline after the first load, on phone and desktop</li>
+        <li>✅ MIT licensed — fork it, change it, ship your own version</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>FocusFlow — built with ❤️ for open source. MIT License.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
