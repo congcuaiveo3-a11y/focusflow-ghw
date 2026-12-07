@@ -18,6 +18,12 @@ easy to read, easy to run, and easy to contribute to.
 - 📊 **Progress stats** — see how many tasks you have completed and how many focus sessions you have finished
 - 📱 **Responsive** — works on phone and desktop, and works offline after the first load
 
+## 🌐 Live demo
+
+**Try FocusFlow right now, no install needed: https://congcuaiveo3-a11y.github.io/focusflow-ghw/**
+
+The demo is hosted on GitHub Pages from this repository. Add a task, start the 25-minute timer, refresh the page — your tasks are still there.
+
 ## 🚀 Try it out
 
 **Option 1 — just open it:**
